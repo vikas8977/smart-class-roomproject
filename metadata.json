@@ -1,0 +1,9 @@
+{
+  "name": "RuralConnect",
+  "description": "A comprehensive hybrid remote learning platform designed for rural colleges, featuring live virtual classrooms, interactive lecture libraries, and AI-powered doubt clearing.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
